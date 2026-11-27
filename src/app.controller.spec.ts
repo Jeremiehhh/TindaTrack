@@ -14,9 +14,10 @@ describe('AppController', () => {
     appController = app.get<AppController>(AppController);
   });
 
-  describe('root', () => {
-    it('should return "Hello World!"', () => {
-      expect(appController.getHello()).toBe('Hello World!');
+  it('should report that the API is running', () => {
+    expect(appController.getStatus()).toMatchObject({
+      name: 'TindaTrack API',
+      status: 'running',
     });
   });
 });

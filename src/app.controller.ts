@@ -5,8 +5,9 @@ import { AppService } from './app.service.js';
 export class AppController {
   constructor(private readonly appService: AppService) {}
 
+  /** GET /api/v1 - health check to confirm the API is running. */
   @Get()
-  getHello(): string {
-    return this.appService.getHello();
+  getStatus() {
+    return this.appService.getStatus();
   }
 }
