@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+*.tsbuildinfo
+
+# Environment variables and secrets (never commit real credentials)
+.env
+.env.*
+!.env.example
+
+# Reference files (lab PDFs and project instructions, not part of the source code)
+Files/
+
+# Personal / AI assistant notes (local only)
+CLAUDE.md
+AGENTS.md
+NOTES.md
+.claude/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Test coverage
+coverage/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
