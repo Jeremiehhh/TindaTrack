@@ -4,6 +4,7 @@ import { TypeOrmModule } from '@nestjs/typeorm';
 import { AppController } from './app.controller.js';
 import { AppService } from './app.service.js';
 import { databaseConfig } from './config/database.config.js';
+import { CheckConstraintsService } from './database/check-constraints.js';
 
 @Module({
   imports: [
@@ -16,6 +17,6 @@ import { databaseConfig } from './config/database.config.js';
     }),
   ],
   controllers: [AppController],
-  providers: [AppService],
+  providers: [AppService, CheckConstraintsService],
 })
 export class AppModule {}

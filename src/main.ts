@@ -11,6 +11,9 @@ async function bootstrap() {
 
   const port = Number(process.env.PORT ?? 3000);
   await app.listen(port);
-  Logger.log(`TindaTrack API running on http://localhost:${port}/api/v1`, 'Bootstrap');
+  Logger.log(
+    `TindaTrack API running on http://localhost:${port}/api/v1`,
+    'Bootstrap',
+  );
 }
 await bootstrap();
