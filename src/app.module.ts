@@ -13,6 +13,8 @@ import { UsersModule } from './users/users.module.js';
 import { ProductsModule } from './products/products.module.js';
 import { CustomersModule } from './customers/customers.module.js';
 import { SalesModule } from './sales/sales.module.js';
+import { UtangModule } from './utang/utang.module.js';
+import { ReportsModule } from './reports/reports.module.js';
 
 @Module({
   imports: [
@@ -28,6 +30,8 @@ import { SalesModule } from './sales/sales.module.js';
     ProductsModule,
     CustomersModule,
     SalesModule,
+    UtangModule,
+    ReportsModule,
   ],
   controllers: [AppController],
   providers: [
