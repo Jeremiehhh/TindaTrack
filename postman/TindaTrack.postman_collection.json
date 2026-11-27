@@ -25,7 +25,8 @@
     },
     {
       "key": "ownerPassword",
-      "value": "Owner@1234"
+      "value": "",
+      "description": "Set to SEED_OWNER_PASSWORD from your .env"
     },
     {
       "key": "cashierUsername",
@@ -33,7 +34,8 @@
     },
     {
       "key": "cashierPassword",
-      "value": "Cashier@1234"
+      "value": "",
+      "description": "Set to SEED_CASHIER_PASSWORD from your .env"
     },
     {
       "key": "ownerToken",
@@ -308,7 +310,7 @@
             },
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"fullName\": \"Juan Dela Cruz\",\n  \"username\": \"staff{{unique}}\",\n  \"password\": \"Staff@1234\",\n  \"role\": \"Cashier\"\n}",
+              "raw": "{\n  \"fullName\": \"Juan Dela Cruz\",\n  \"username\": \"staff{{unique}}\",\n  \"password\": \"staff-{{unique}}-pw\",\n  \"role\": \"Cashier\"\n}",
               "options": {
                 "raw": {
                   "language": "json"
