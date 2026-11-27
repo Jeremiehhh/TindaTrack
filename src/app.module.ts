@@ -8,6 +8,8 @@ import { databaseConfig } from './config/database.config.js';
 import { CheckConstraintsService } from './database/check-constraints.js';
 import { HttpExceptionFilter } from './common/filters/http-exception.filter.js';
 import { createValidationPipe } from './common/pipes/validation.pipe.js';
+import { AuthModule } from './auth/auth.module.js';
+import { UsersModule } from './users/users.module.js';
 
 @Module({
   imports: [
@@ -18,6 +20,8 @@ import { createValidationPipe } from './common/pipes/validation.pipe.js';
       inject: [ConfigService],
       useFactory: databaseConfig,
     }),
+    AuthModule,
+    UsersModule,
   ],
   controllers: [AppController],
   providers: [
